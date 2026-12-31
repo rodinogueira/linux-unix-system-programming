@@ -1,0 +1,36 @@
+cat > .gitignore <<'EOF'
+# Compiled files
+*.o
+*.a
+*.so
+*.out
+*.exe
+
+# Build directories
+build/
+dist/
+
+# Debug files
+*.core
+core
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+EOF
